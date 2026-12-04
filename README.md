@@ -51,9 +51,9 @@
 ## ⌁ Tech I use
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,java,c,mysql,dart&perline=7" alt="Languages: Python, TypeScript, JavaScript, Java, C, SQL, Dart"><br>
-  <img src="https://skillicons.dev/icons?i=react,vite,astro,django,tailwind,supabase,sqlite&perline=7" alt="Web and data: React, Vite, Astro, Django, Tailwind, Supabase, SQLite"><br>
-  <img src="https://skillicons.dev/icons?i=git,githubactions,docker,cloudflare,vscode,arduino,raspberrypi&perline=7" alt="Tools and hardware: Git, GitHub Actions, Docker, Cloudflare, VS Code, Arduino, Raspberry Pi">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,rust,java,c,mysql,dart&perline=8" alt="Languages: Python, TypeScript, JavaScript, Rust, Java, C, SQL, Dart"><br>
+  <img src="https://skillicons.dev/icons?i=react,vite,astro,tauri,django,tailwind,supabase,sqlite&perline=8" alt="Web, apps and data: React, Vite, Astro, Tauri, Django, Tailwind, Supabase, SQLite"><br>
+  <img src="https://skillicons.dev/icons?i=powershell,git,githubactions,docker,cloudflare,vscode,arduino,raspberrypi&perline=8" alt="Tools and hardware: PowerShell, Git, GitHub Actions, Docker, Cloudflare, VS Code, Arduino, Raspberry Pi">
 </p>
 
 <br>
@@ -61,10 +61,10 @@
 ## ⌁ Currently
 
 ```text
-▸ building   Normalday into my everyday toolkit
-▸ building   a Windows maintenance tool  (PowerShell → desktop app)
-▸ learning   systems, networking & security
-▸ studying   B.Eng. Computer Engineering @ Thammasat (Rangsit), 2023 –
+▸ building     Normalday into my everyday toolkit
+▸ maintaining  PC Maintenance (PowerShell + Tauri desktop app)
+▸ learning     systems, networking & security
+▸ studying     B.Eng. Computer Engineering @ Thammasat (Rangsit), 2023 –
 ```
 
 <br>
